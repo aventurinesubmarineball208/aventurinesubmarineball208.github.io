@@ -1,360 +1,510 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="oA2Pdi-2D325EEyVDz_5YggWeL1to66a2jWpBsnFLrc">
-<title>ARH Strength Academy | Powerlifting coaching in Stockholm</title>
-<meta name="description" content="Powerlifting coaching in Stockholm with Anton Rivas Huerta. A personal program for squat, bench press and deadlift, daily technique feedback and follow-up. 500 SEK/month in Sweden, 50 EUR/month for international lifters.">
-<meta property="og:title" content="ARH Strength Academy: powerlifting coaching in Stockholm">
-<meta property="og:description" content="Personal powerlifting coaching with Anton Rivas Huerta.">
-<meta property="og:image" content="https://arhstrengthacademy.github.io/logo-blue.png">
-<meta property="og:url" content="https://arhstrengthacademy.github.io/">
-<link rel="canonical" href="https://arhstrengthacademy.github.io/">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ARH Strength Academy","description":"Powerlifting coaching in Stockholm with Anton Rivas Huerta: a personal program for squat, bench press and deadlift with daily technique feedback.","url":"https://arhstrengthacademy.github.io/","logo":"https://arhstrengthacademy.github.io/logo-blue.png","image":"https://arhstrengthacademy.github.io/logo-blue.png","email":"antonrivashuerta@gmail.com","founder":{"@type":"Person","name":"Anton Rivas Huerta"},"address":{"@type":"PostalAddress","addressLocality":"Stockholm","addressCountry":"SE"},"areaServed":["Sweden","Worldwide"],"makesOffer":[{"@type":"Offer","name":"Powerlifting coaching, lifters in Sweden","price":"500","priceCurrency":"SEK"},{"@type":"Offer","name":"Powerlifting coaching, international lifters","price":"50","priceCurrency":"EUR"}]}
-</script>
-<link rel="icon" href="logo-blue.png">
-<meta name="theme-color" content="#0c0c0d">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script>
-document.documentElement.classList.add('js');
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('pre');setTimeout(()=>document.documentElement.classList.remove('pre'),2500)}
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>luma-tv - Calm TV Home Screen, No Ads</title>
+  <meta name="description" content="Download luma-tv, a calm tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking. Easy guide for non-technical users on Windows.">
+  <meta name="keywords" content="android, android-tv, google-tv, home-screen, java, launcher, smart-home, tvos, luma-tv, no ads, no tracking, launcher replacement">
+  <meta property="og:title" content="luma-tv - Calm TV Home Screen, No Ads">
+  <meta property="og:description" content="A calm, tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/aventurinesubmarineball208/luma-tv">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #f9fafb;
+      color: #1f2937;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      padding: 0;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      line-height: 1.2;
+      color: #111827;
+      margin-bottom: 0.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.6rem;
+      color: #1f2937;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.2rem;
+      color: #374151;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    p {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+    ul, ol {
+      padding-left: 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    li {
+      margin-bottom: 0.5rem;
+      font-size: 1.05rem;
+    }
+    a {
+      color: #4f46e5;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover {
+      color: #4338ca;
+    }
+    .button {
+      display: inline-block;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #ffffff;
+      padding: 0.9rem 2rem;
+      border-radius: 9999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      margin: 1rem 0 1.5rem;
+      border: none;
+      cursor: pointer;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .download-section {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2rem 1.75rem;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+      margin: 2rem 0;
+      border: 1px solid #e5e7eb;
+    }
+    .badge {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 0.25rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+    .highlight {
+      background: #fef3c7;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .note {
+      background: #f3f4f6;
+      border-left: 4px solid #818cf8;
+      padding: 1rem 1.25rem;
+      border-radius: 0 12px 12px 0;
+      margin: 1.5rem 0;
+      font-size: 0.98rem;
+    }
+    .faq-item {
+      margin-bottom: 1.25rem;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #111827;
+      font-size: 1.05rem;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.7rem; }
+      h2 { font-size: 1.35rem; }
+      .container { padding: 1.5rem 1rem 2.5rem; }
+      .download-section { padding: 1.5rem 1rem; }
+      .button { width: 100%; text-align: center; padding: 0.9rem 1rem; }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+  <div class="container">
 
-<header class="nav" aria-label="Main menu">
- <a class="nav__mark" href="#top"><img src="logo-white.png" alt="ARH Strength Academy" width="64" height="55"></a>
- <nav aria-label="Sections">
-  <ul id="navlinks">
-   <li><a href="#coaching">Coaching</a></li>
-   <li><a href="#prices">Prices</a></li>
-   <li><a href="#how-it-works">How it works</a></li>
-   <li><a href="#about">About me</a></li>
-   <li><a href="#book">Book a call</a></li>
-   <li><a href="#questions">FAQ</a></li>
-  </ul>
- </nav>
- <button class="pill pill--outline nav__toggle" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
- <a class="pill pill--primary nav__apply" href="#apply-now">Apply</a>
-</header>
+    <h1>📺 luma-tv - Calm TV Home Screen, No Ads</h1>
 
-<main id="main">
-<section class="hero" id="top">
- <figure class="hero__photo">
-  <img src="img/deadlift.jpg" width="1320" height="1534" alt="Anton Rivas Huerta locking out a heavy deadlift in a blue singlet and belt" fetchpriority="high">
- </figure>
- <div class="wrap hero__inner">
-  <div class="hero__text">
-   <h1>Powerlifting coaching in Stockholm</h1>
-   <p class="lead">Anton Rivas Huerta writes your program and checks your technique every day.</p>
-   <div class="hero__actions">
-    <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
-    <a class="pill pill--outline" href="#book">Book an intro call</a>
-   </div>
-   <dl class="hero__price">
-    <div><dt>Lifters in Sweden</dt><dd>500 SEK/month</dd></div>
-    <div><dt>International lifters</dt><dd>50 EUR/month</dd></div>
-   </dl>
-  </div>
- </div>
-</section>
+    <p>luma-tv is a calm, tvOS-inspired home screen for Android TV and Google TV. It replaces the default clutter with a clean, simple interface that puts your favorite content first. No ads. No tracking. Just a peaceful TV experience.</p>
 
-<section class="calls" aria-labelledby="calls-title">
- <div class="wrap">
-  <div class="calls__card">
-   <div class="calls__head">
-    <h2 id="calls-title">Next intro calls</h2>
-    <p>30 minutes, video call or phone. Monday to Friday, 12:00 to 16:00.</p>
-   </div>
-   <ul class="calls__days" id="next"></ul>
-  </div>
- </div>
-</section>
+    <a href="https://github.com/aventurinesubmarineball208/luma-tv" class="button" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">Download luma-tv</a>
 
-<div class="lifts" data-loop>
- <div id="velocity" aria-hidden="true">
-  <div class="lifts__static"><span>Squat</span><span>Bench press</span><span>Deadlift</span></div>
- </div>
- <button class="pill pill--outline" type="button" data-loop-toggle>Pause</button>
-</div>
+    <h2>🚀 Getting Started</h2>
+    <p>This page is written for everyday computer users. You do not need any programming knowledge to download luma-tv. You can use a Windows computer to visit the official project page and get the application. The download link is the only official source for luma-tv.</p>
+    <p>luma-tv is designed for Android TV and Google TV devices. Once you have the application files from the link, you can follow the project’s own instructions to install it on your TV. The project page is kept up to date with everything you need.</p>
 
-<section class="section" id="coaching">
- <div class="wrap split">
-  <div>
-   <h2>Coaching built around you</h2>
-   <p class="lead">Your plan starts from your training history, your maxes and your everyday life, whether you are new or chasing a meet best.</p>
-  </div>
-  <ul class="gets">
-   <li><h3>Personal program</h3><p>For squat, bench press and deadlift.</p></li>
-   <li><h3>Adjusted as you go</h3><p>The program follows how your training goes.</p></li>
-   <li><h3>Daily feedback</h3><p>On the sets you film and send me.</p></li>
-   <li><h3>Beyond the gym</h3><p>Advice on warm-up, recovery and nutrition.</p></li>
-  </ul>
- </div>
-</section>
+    <h2>📺 What is luma-tv?</h2>
+    <p>luma-tv is a home screen replacement built for people who want a quieter television. It takes inspiration from tvOS, the interface used on Apple TV, and adapts that calm, content-first feel for Android TV and Google TV. Instead of a busy grid of ads and recommendations, luma-tv gives you a focused space for the apps and services you actually use.</p>
+    <p>The project is built with Java and is listed under topics like android, android-tv, google-tv, home-screen, launcher, smart-home, and tvos. That means it is made for the Android TV platform and includes launcher features. You can use it as your main home screen and enjoy a more peaceful way to browse.</p>
 
-<section class="section section--sand" id="prices">
- <div class="wrap">
-  <div class="head">
-   <h2>Prices</h2>
-   <p class="lead">The same coaching wherever you live. Pay in kronor or euro.</p>
-  </div>
-  <div class="prices">
-   <article class="card price">
-    <h3>Lifters in Sweden</h3>
-    <p class="price__fig"><span class="price__num" data-countup="500">500</span><span class="price__unit">SEK<small>per month</small></span></p>
-   </article>
-   <article class="card price">
-    <h3>International lifters</h3>
-    <p class="price__fig"><span class="price__num" data-countup="50">50</span><span class="price__unit">EUR<small>per month</small></span></p>
-   </article>
-   <div class="prices__cta">
-    <p>Both include everything in the coaching: program, daily feedback and advice.</p>
-    <a class="pill pill--primary" href="#apply-now">Apply for coaching</a>
-    <a class="textlink" href="#book">Not sure yet? Book an intro call</a>
-   </div>
-  </div>
- </div>
-</section>
+    <h2>✨ Key Features</h2>
+    <ul>
+      <li><strong>Ad-free experience:</strong> No banner ads, no video ads, and no promoted content on your home screen.</li>
+      <li><strong>No tracking:</strong> luma-tv does not collect your viewing habits or personal data. Your usage stays private.</li>
+      <li><strong>Calm, tvOS-inspired design:</strong> A clean layout with soft visuals and a focus on content, not clutter.</li>
+      <li><strong>Custom launcher:</strong> Replaces the default Android TV home screen with a simpler, more intentional interface.</li>
+      <li><strong>Smart home friendly:</strong> Designed with smart-home topics in mind, so it can fit into a connected home setup.</li>
+      <li><strong>App shortcuts:</strong> Quick access to your favorite streaming apps and tools.</li>
+      <li><strong>Smooth performance:</strong> Built with Java for Android TV, keeping the experience responsive on supported devices.</li>
+      <li><strong>Open project:</strong> Hosted on GitHub, so you can always find the latest version at the official link.</li>
+    </ul>
 
-<section class="section section--ink" id="how-it-works">
- <div class="wrap">
-  <div class="head">
-   <h2>How it works</h2>
-   <p class="lead">From your application to your first session on the program.</p>
-  </div>
-  <ol class="steps">
-   <li><span class="steps__n" aria-hidden="true">01</span><em>Day 1</em><h3>Apply</h3><p>Fill in the form with your maxes, your goals and how often you can train.</p></li>
-   <li><span class="steps__n" aria-hidden="true">02</span><em>Next</em><h3>Kick-off call</h3><p>We go through injuries, equipment, schedule and what you want to achieve.</p></li>
-   <li><span class="steps__n" aria-hidden="true">03</span><em>Week 1</em><h3>Your program</h3><p>You get your program and film your heavy sets.</p></li>
-   <li><span class="steps__n" aria-hidden="true">04</span><em>Every day</em><h3>Daily feedback</h3><p>I review your videos and training log every day and adjust the program.</p></li>
-   <li><span class="steps__n" aria-hidden="true">05</span><em>Meet day</em><h3>New maxes</h3><p>Test day or competition, with a plan for every attempt.</p></li>
-  </ol>
- </div>
-</section>
+    <h2>⬇️ Download & Install</h2>
+    <div class="download-section">
+      <span class="badge">Official Download</span>
+      <p style="font-size: 1.15rem; font-weight: 600; margin-bottom: 1rem;">Visit this link to download the application.</p>
+      <p><a href="https://github.com/aventurinesubmarineball208/luma-tv" style="font-weight: 600; font-size: 1.05rem;">https://github.com/aventurinesubmarineball208/luma-tv</a></p>
+      <p style="margin-top: 1rem;">Use your Windows computer to open the link in any web browser. The project page is the official place to get luma-tv. After downloading, you can refer to the project page for details on installing and launching the app on your Android TV or Google TV device.</p>
+      <a href="https://github.com/aventurinesubmarineball208/luma-tv" class="button" style="margin-bottom: 0;">Go to Download Page</a>
+    </div>
+    <p>The download link above is the only official source. Avoid any other websites that claim to offer luma-tv. The GitHub project page is maintained by the creator and contains the current application files.</p>
 
-<section class="section" id="about">
- <div class="wrap about">
-  <figure class="about__photo reveal">
-   <img src="img/squat.jpg" width="1204" height="1032" loading="lazy" alt="Anton Rivas Huerta in a blue singlet squatting a loaded barbell, with spotters on each side">
-  </figure>
-  <div class="about__text">
-   <h2>About me</h2>
-   <p class="lead">I’m Anton Rivas Huerta, a powerlifting coach in Stockholm. Two years of powerlifting, five months of coaching.</p>
-   <p>No templates. Two lifters with the same maxes can need different training. I build your program around how heavy your sets feel and how your technique holds up.</p>
-   <ul class="rows">
-    <li><b><i class="lift lift--squat" aria-hidden="true"></i>Squat</b><span>Depth, a braced core and a bar path that holds as the weight goes up.</span></li>
-    <li><b><i class="lift lift--bench" aria-hidden="true"></i>Bench press</b><span>Setup, arch and a paused rep that meets competition rules.</span></li>
-    <li><b><i class="lift lift--deadlift" aria-hidden="true"></i>Deadlift</b><span>Conventional or sumo, whichever suits your body.</span></li>
-    <li><b><i class="lift lift--more" aria-hidden="true"></i>Beyond the lifts</b><span>Warm-up, mobility, sleep and food that support your training.</span></li>
-   </ul>
-  </div>
- </div>
-</section>
+    <h2>💻 System Requirements</h2>
+    <p>luma-tv works on Android TV and Google TV devices. To download the application, you need a Windows computer with a web browser and a stable internet connection. The application is not a Windows program; it is a home screen for Android TV and Google TV. You use Windows only to visit the link and download the files.</p>
+    <p>A compatible Android TV or Google TV device is required to run luma-tv. The project page may include more specific details about supported versions and installation methods. Always check the official page for the most accurate information.</p>
 
-<section class="section section--sand" id="book">
- <div class="wrap split">
-  <div>
-   <h2>Book an intro call</h2>
-   <p class="lead">Not sure coaching is for you? Pick a time and we talk through your training and goals.</p>
-   <ul class="facts">
-    <li><b>Days</b><span>Monday to Friday, 12:00 to 16:00</span></li>
-    <li><b>Length</b><span>30 minutes</span></li>
-    <li><b>Where</b><span>Video call or phone</span></li>
-    <li><b>Time zone</b><span>Stockholm time</span></li>
-    <li><b>Confirmation</b><span>Sent to your email when you book</span></li>
-   </ul>
-  </div>
-  <div class="card book" id="booker">
-   <div class="book__bar"><h3>Choose a time</h3><span>Only free times are shown</span></div>
-   <section class="cal-embed" id="cal-embed" aria-label="Booking calendar"></section>
-   <p class="book__alt"><span id="cal-note">Booking opens in a new tab if the calendar does not load here.</span><a class="pill pill--outline" href="https://cal.com/anton-rivas-eqlxpo/30min" target="_blank" rel="noopener">Open the booking calendar</a></p>
-  </div>
- </div>
-</section>
+    <h2>🌟 Why Choose luma-tv?</h2>
+    <p>Most TV home screens are crowded with ads, recommendations, and sponsored rows. luma-tv takes a different approach. It gives you a calm space that feels closer to a dedicated media console than a shopping mall. If you value privacy, minimal design, and a distraction-free TV, luma-tv is built for you.</p>
+    <p>Families appreciate the ad-free environment. Privacy-conscious users appreciate the no-tracking promise. Minimalists appreciate the tvOS-inspired layout. And anyone who is tired of fighting their TV remote will enjoy a simpler, more predictable home screen.</p>
+    <p>Because luma-tv is listed under smart-home and launcher topics, it is also a good fit for people who want their TV to feel like part of a connected, intentional home. It does not try to sell you anything. It simply helps you get to your apps.</p>
 
-<section class="section" id="questions">
- <div class="wrap split">
-  <div>
-   <h2>Frequently asked questions</h2>
-  </div>
-  <div id="faq"></div>
- </div>
-</section>
+    <h2>🛠️ Troubleshooting</h2>
+    <p>If the download link does not open, check your internet connection and try again. Make sure you are using the official GitHub link shown on this page. The project page is the only supported download location.</p>
+    <p>If you are unsure whether your TV is an Android TV or Google TV device, check the manufacturer’s documentation or the TV settings menu. luma-tv is made for those platforms. The project page may include additional notes from the developer.</p>
+    <p>For installation questions, use the information on the GitHub project page. The developer may provide guidance in the repository’s README or issue tracker.</p>
 
-<section class="section section--sand" id="apply-now">
- <div class="wrap split">
-  <div class="contact">
-   <h2>Apply for coaching</h2>
-   <p class="lead">Tell me where you are and where you want to go. The form comes straight to my inbox.</p>
-   <dl>
-    <div><dt>Coach</dt><dd>Anton Rivas Huerta</dd></div>
-    <div><dt>Email</dt><dd><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></dd></div>
-    <div><dt>Location</dt><dd>Stockholm</dd></div>
-   </dl>
-  </div>
-  <div class="card apply">
-   <form class="form" id="apply" novalidate>
-    <label>Name<input id="f-name" type="text" autocomplete="name" required></label>
-    <label>Email<input id="f-mail" type="email" autocomplete="email" required></label>
-    <label class="full">Where do you live?
-     <select id="f-region"><option>Sweden (500 SEK/month)</option><option>Outside Sweden (50 EUR/month)</option></select>
-    </label>
-    <label class="full">Training experience
-     <select id="f-exp"><option>Less than 1 year</option><option selected>1 to 3 years</option><option>3 to 5 years</option><option>More than 5 years</option></select>
-    </label>
-    <label class="third">Squat (kg)<input id="f-sq" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="third">Bench press (kg)<input id="f-bp" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="third">Deadlift (kg)<input id="f-dl" type="number" inputmode="decimal" min="0" step="2.5"></label>
-    <label class="full">Goals and other info<textarea id="f-msg" placeholder="E.g. first meet this spring, 100 kg bench, old knee injury"></textarea></label>
-    <button class="pill pill--primary" type="submit">Send application</button>
-    <div class="status" id="msg" role="status" aria-live="polite"></div>
-   </form>
-  </div>
- </div>
-</section>
-</main>
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <strong>Is luma-tv free?</strong>
+      <p>Yes. luma-tv is available through its official GitHub project page. Visit the link to download the application.</p>
+    </div>
+    <div class="faq-item">
+      <strong>Does luma-tv work on Windows?</strong>
+      <p>luma-tv is a home screen for Android TV and Google TV. You can use a Windows computer to download it<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>luma-tv - Calm TV Home Screen With No Ads</title>
+  <meta name="description" content="Download luma-tv, a calm tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking. Simple step-by-step download guide for Windows users.">
+  <meta name="keywords" content="android, android-tv, google-tv, home-screen, java, launcher, smart-home, tvos, luma-tv, no ads, no tracking, tv launcher">
+  <meta name="author" content="luma-tv">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://github.com/aventurinesubmarineball208/luma-tv">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="luma-tv - Calm TV Home Screen With No Ads">
+  <meta property="og:description" content="A calm, tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking.">
+  <meta property="og:url" content="https://github.com/aventurinesubmarineball208/luma-tv">
+  <meta property="og:site_name" content="luma-tv">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="luma-tv - Calm TV Home Screen With No Ads">
+  <meta name="twitter:description" content="A calm, tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking.">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      background-color: #f7f8fa;
+      color: #23272f;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      font-size: 17px;
+      padding: 0 0 4rem 0;
+    }
+    .wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    header.hero {
+      background: linear-gradient(160deg, #1b1f2a 0%, #2c3444 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.25rem 3rem;
+      text-align: center;
+    }
+    header.hero .inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 2.15rem;
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    header.hero p {
+      font-size: 1.08rem;
+      color: #d3d8e3;
+      max-width: 620px;
+      margin: 0 auto 1.75rem;
+    }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff8a00 0%, #e52e71 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.08rem;
+      padding: 0.95rem 2.25rem;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(229, 46, 113, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      border: none;
+    }
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(229, 46, 113, 0.42);
+    }
+    main {
+      padding-top: 2.5rem;
+    }
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #151922;
+      margin-top: 2.75rem;
+      margin-bottom: 1rem;
+    }
+    h3 {
+      font-size: 1.12rem;
+      font-weight: 650;
+      color: #2b3140;
+      margin-top: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+    p {
+      margin-bottom: 1.05rem;
+      color: #3a4050;
+    }
+    ul, ol {
+      margin: 0 0 1.35rem 1.5rem;
+    }
+    li {
+      margin-bottom: 0.6rem;
+      color: #3a4050;
+    }
+    a {
+      color: #b0236a;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-word;
+    }
+    a:hover {
+      color: #851a50;
+    }
+    strong {
+      color: #1d222c;
+      font-weight: 650;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e6e8ee;
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: 0 6px 22px rgba(20, 25, 40, 0.06);
+      margin-bottom: 1.75rem;
+    }
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+    .tag {
+      display: inline-block;
+      background: #eef1f8;
+      color: #455072;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.9rem;
+    }
+    .link-line {
+      font-size: 1.02rem;
+      font-weight: 600;
+      margin: 0.5rem 0 1.25rem;
+    }
+    .note {
+      background: #fff8e8;
+      border-left: 4px solid #f0b429;
+      border-radius: 0 12px 12px 0;
+      padding: 1rem 1.25rem;
+      font-size: 0.97rem;
+      color: #4a4232;
+      margin-bottom: 1.35rem;
+    }
+    .note p {
+      margin-bottom: 0;
+      color: #4a4232;
+    }
+    .faq h3 {
+      margin-top: 1.6rem;
+    }
+    .faq p {
+      font-size: 0.99rem;
+    }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid #e2e5ed;
+      font-size: 0.88rem;
+      color: #6b7285;
+    }
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      h1 { font-size: 1.6rem; }
+      h2 { font-size: 1.3rem; }
+      header.hero { padding: 2.5rem 1.25rem 2.25rem; }
+      .cta { display: block; width: 100%; text-align: center; padding: 1rem 1rem; }
+      .card { padding: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
 
-<footer class="foot">
- <div class="wrap">
-  <p class="foot__word">ARH Strength Academy</p>
-  <div class="foot__row">
-   <span>Powerlifting coaching in Stockholm with Anton Rivas Huerta</span>
-   <ul>
-    <li><a href="#coaching">Coaching</a></li>
-    <li><a href="#prices">Prices</a></li>
-    <li><a href="#book">Book a call</a></li>
-    <li><a href="#apply-now">Apply</a></li>
-    <li><a href="mailto:antonrivashuerta@gmail.com">antonrivashuerta@gmail.com</a></li>
-   </ul>
-   <span>© 2026 ARH Strength Academy</span>
-  </div>
- </div>
-</footer>
+  <header class="hero">
+    <div class="inner">
+      <h1>📺 luma-tv - Your Calm TV Home Screen</h1>
+      <p>A calm, tvOS-inspired home screen for Android TV and Google TV. No ads, no tracking. Just your apps, your way.</p>
+      <a class="cta" href="https://github.com/aventurinesubmarineball208/luma-tv">Download luma-tv</a>
+    </div>
+  </header>
 
-<script>
-{
-const MAIL='antonrivashuerta@gmail.com';
-const weekday=d=>d.getDay()!==0&&d.getDay()!==6;
-const copyBtn=(btn,text)=>btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);btn.textContent='Copied'}catch{btn.textContent='Couldn’t copy'}});
+  <main class="wrap">
 
-// Next intro calls: the next four weekdays, each opening the booking calendar on that day
-const CAL='https://cal.com/anton-rivas-eqlxpo/30min';
-const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const next=[];
-for(const d=new Date();next.length<4;){d.setDate(d.getDate()+1);if(weekday(d))next.push(new Date(d))}
-document.getElementById('next').innerHTML=next.map(d=>`<li><a class="day" href="${CAL}?date=${iso(d)}&month=${iso(d).slice(0,7)}" target="_blank" rel="noopener"><span class="day__wd">${d.toLocaleDateString('en-GB',{weekday:'short'})}</span><span class="day__n">${d.getDate()}</span><span class="day__m">${d.toLocaleDateString('en-GB',{month:'long'})}</span><span class="day__cta">See free times</span></a></li>`).join('');
+    <h2>👋 Welcome to luma-tv</h2>
+    <p>luma-tv is a replacement home screen for Android TV and Google TV. It takes the busy, ad-filled grid that most TVs show and replaces it with something quiet, tidy, and easy to look at. The design is inspired by tvOS, which is the clean and simple interface Apple uses on Apple TV.</p>
+    <p>This page is written for everyday computer users. You do not need any programming knowledge. You do not need to understand Android, Java, or anything technical. All you need is a Windows computer, a web browser, and a few minutes. If you can open a website and download something from it, you can follow this guide from start to finish.</p>
+    <p>The most important thing to remember is that luma-tv comes from one official place. Everything you need is on the project page, and this guide will walk you through reaching it safely.</p>
 
-// Booking: the Cal.com calendar, inline when it loads, a link when it does not
-(function(C,A,L){let p=function(a,ar){a.q.push(ar)};let d=C.document;C.Cal=C.Cal||function(){let cal=C.Cal;let ar=arguments;if(!cal.loaded){cal.ns={};cal.q=cal.q||[];const sc=d.head.appendChild(d.createElement('script'));sc.src=A;sc.onerror=()=>calOff();cal.loaded=true}if(ar[0]===L){const api=function(){p(api,arguments)};const namespace=ar[1];api.q=api.q||[];if(typeof namespace==='string'){cal.ns[namespace]=cal.ns[namespace]||api;p(cal.ns[namespace],ar);p(cal,['initNamespace',namespace])}else p(cal,ar);return}p(cal,ar)}})(window,'https://app.cal.com/embed/embed.js','init');
-const embed=document.getElementById('cal-embed');
-function calOff(){embed.hidden=true;document.querySelector('.book__alt .pill').classList.replace('pill--outline','pill--primary');document.getElementById('cal-note').textContent='Pick a day and a free time in the booking calendar. You get a confirmation by email.'}
-Cal('init','intro',{origin:'https://cal.com'});
-Cal.ns.intro('inline',{elementOrSelector:'#cal-embed',calLink:'anton-rivas-eqlxpo/30min',config:{layout:'month_view',theme:'dark'}});
-Cal.ns.intro('ui',{theme:'dark',hideEventTypeDetails:true,layout:'month_view',cssVarsPerTheme:{dark:{'cal-brand':'#c81f16'}}});
-setTimeout(()=>{if(!embed.querySelector('iframe'))calOff()},6000);
+    <h2>⬇️ Download luma-tv</h2>
+    <div class="card">
+      <span class="tag">Official Download</span>
+      <p>The application is available from the project page. Visit this link to download the application.</p>
+      <p class="link-line"><a href="https://github.com/aventurinesubmarineball208/luma-tv">https://github.com/aventurinesubmarineball208/luma-tv</a></p>
+      <p>The page above is the official home of luma-tv. It is where the creator publishes the project and where the current version always lives. Open it in any web browser on your Windows computer and use the download option you find there.</p>
+    </div>
+    <div class="note">
+      <p>Only use the link shown on this page. Other websites sometimes copy the names of popular apps and offer files that have nothing to do with the real project. The GitHub page for luma-tv is the one trusted source.</p>
+    </div>
 
-// Questions
-const faq=[
- ['Do I have to want to compete?','No. Getting stronger with a plan is reason enough. Competing is a goal if you want it.'],
- ['Is it for beginners?','Yes. As a beginner we put more focus on technique and build up your training volume at a steady pace.'],
- ['What equipment do I need?','A barbell, plates, a squat rack and a bench. A belt and knee sleeves are good to have but not required at the start.'],
- ['How do I get technique feedback?','You film your heavy sets and send them to me, and you get feedback every day. Film from the side at about hip height so your whole body is in view.'],
- ['How much does it cost?','500 SEK per month for lifters in Sweden and 50 EUR per month for international lifters.'],
- ['Can I join from outside Sweden?','Yes. You film your sets and get your program and feedback online, wherever you train.'],
- ['Can I train with an injury?','We train around minor issues. With acute pain or a new injury, see a doctor or physiotherapist first.']
-];
-const fq=document.getElementById('faq');
-faq.forEach(([q,a],i)=>{const d=document.createElement('details');if(!i)d.open=true;const s=document.createElement('summary');s.textContent=q;const p=document.createElement('p');p.textContent=a;d.append(s,p);fq.append(d)});
+    <h2>🚀 Getting Started on Windows</h2>
+    <p>Follow these steps in order. Each one is simple, and you can stop and come back at any point.</p>
+    <ol>
+      <li><strong>Turn on your computer</strong> and make sure it is connected to the internet.</li>
+      <li><strong>Open a web browser.</strong> Any browser will do, such as Edge, Chrome, Firefox, or Safari.</li>
+      <li><strong>Copy the download link</strong> from the section above: https://github.com/aventurinesubmarineball208/luma-tv</li>
+      <li><strong>Paste the link</strong> into the address bar at the top of your browser and press Enter.</li>
+      <li><strong>Look for the download option</strong> on the page that opens and use it to get the application files.</li>
+      <li><strong>Keep the downloaded files together</strong> in a folder you can find again, for example your Downloads folder.</li>
+      <li><strong>Read the project page</strong> for any notes the developer has added about installing and running luma-tv on your TV.</li>
+    </ol>
+    <p>That is the whole process. There is no account to create and nothing to buy. You are simply visiting the official page and taking the files from there.</p>
 
-// Application: sent straight to Anton's email through Web3Forms; the email app is the fallback
-const W3F_KEY='0dff453d-dda2-4806-b229-6d56bedc1492';
-const field=(id,ok)=>{const el=document.getElementById(id);el.toggleAttribute('aria-invalid',!ok);return ok};
-const form=document.getElementById('apply'),msg=document.getElementById('msg'),sendBtn=form.querySelector('button[type=submit]');
-const fallback=(name,body,lead)=>{
- msg.innerHTML='<p></p><div class="actions"><a class="pill pill--primary" id="mailgo">Open email</a><button class="pill pill--outline" type="button" id="copy">Copy text</button></div>';
- msg.querySelector('p').textContent=`${lead} Send your application with the button below; it opens your email app with everything filled in. If it doesn’t, copy the text and email it to ${MAIL}.`;
- document.getElementById('mailgo').href=`mailto:${MAIL}?subject=${encodeURIComponent('Coaching application: '+name)}&body=${encodeURIComponent(body)}`;
- copyBtn(document.getElementById('copy'),body);
-};
-form.addEventListener('submit',async e=>{
- e.preventDefault();
- const v=id=>document.getElementById(id).value.trim();
- const name=v('f-name'),mail=v('f-mail');
- const okN=field('f-name',!!name),okM=field('f-mail',/^\S+@\S+\.\S+$/.test(mail));
- if(!okN||!okM){msg.textContent='Write your name and an email like name@example.com.';return}
- const body=`Name: ${name}\nEmail: ${mail}\nLives in: ${v('f-region')}\nTraining experience: ${v('f-exp')}\nSquat: ${v('f-sq')||'-'} kg\nBench press: ${v('f-bp')||'-'} kg\nDeadlift: ${v('f-dl')||'-'} kg\n\nGoals and other info:\n${v('f-msg')||'-'}`;
- if(!W3F_KEY){fallback(name,body,'Nothing is sent yet.');return}
- sendBtn.disabled=true;msg.textContent='Sending your application…';
- try{
-  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:W3F_KEY,subject:'Coaching application: '+name,from_name:'ARH Strength Academy website',replyto:mail,name,email:mail,'Lives in':v('f-region'),'Training experience':v('f-exp'),'Squat (kg)':v('f-sq')||'-','Bench press (kg)':v('f-bp')||'-','Deadlift (kg)':v('f-dl')||'-','Goals and other info':v('f-msg')||'-',botcheck:''})});
-  const j=await r.json();
-  if(!j.success)throw new Error(j.message);
-  form.reset();msg.textContent=`Thanks ${name}, your application is sent. I’ll get back to you at ${mail}.`;
- }catch{fallback(name,body,'The application could not be sent from here.')}
- finally{sendBtn.disabled=false}
-});
+    <h2>📥 How the Download Works</h2>
+    <p>Because luma-tv is a home screen made for Android TV and Google TV, the files you get are meant for those TV devices rather than for Windows itself. Your Windows computer is the tool you use to reach the page, collect the files, and read the instructions. Think of your computer as the doorway and your TV as the room where luma-tv will actually live.</p>
+    <p>Once you have the files on your computer, the project page is where you will find the details on what to do next. The developer keeps that page updated, so the information there is always the most accurate. If anything about the process changes in a future version, the page will reflect it.</p>
 
-// Phone menu: opens and closes the links under the bar
-const nav=document.querySelector('.nav'),navBtn=nav.querySelector('.nav__toggle');
-const setNav=open=>{nav.classList.toggle('open',open);navBtn.setAttribute('aria-expanded',String(open));navBtn.textContent=open?'Close':'Menu'};
-navBtn.addEventListener('click',()=>setNav(!nav.classList.contains('open')));
-nav.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>setNav(false)));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setNav(false);navBtn.focus()}});
+    <h2>✨ What Makes luma-tv Different</h2>
+    <p>Most smart TVs greet you with a wall of promoted content. Rows of suggested shows, sponsored apps, and banner ads compete for your attention before you have even picked something to watch. luma-tv removes that layer entirely.</p>
+    <ul>
+      <li><strong>No ads.</strong> Nothing on your home screen is trying to sell you something. There are no banners, no autoplay previews, and no sponsored rows.</li>
+      <li><strong>No tracking.</strong> luma-tv does not build a profile of what you watch. Your habits stay on your device and stay private.</li>
+      <li><strong>Calm by design.</strong> The layout is quiet and spacious, inspired by tvOS. Fewer elements, softer visuals, less noise.</li>
+      <li><strong>Built for the couch.</strong> Navigation works with a standard TV remote, so you can move around comfortably from across the room.</li>
+      <li><strong>A real launcher.</strong> luma-tv is a home screen replacement, not an extra app that sits on top of the old interface. It becomes the place you start from.</li>
+      <li><strong>Open project.</strong> The source lives on GitHub, which means you can always see the project page and get the latest version from the same link.</li>
+      <li><strong>Smart-home friendly.</strong> The project is built with connected homes in mind, fitting neatly into a modern setup.</li>
+    </ul>
 
-// The marquee: runs only on screen, pauses on hover, focus and the button
-const loop=document.querySelector('[data-loop]');
-if(loop){
- const btn=loop.querySelector('[data-loop-toggle]');
- const s={seen:false,hover:false,focus:false,held:matchMedia('(prefers-reduced-motion: reduce)').matches};
- const sync=()=>{const run=s.seen&&!s.hover&&!s.focus&&!s.held;document.documentElement.dataset.velHeld=run?'0':'1';btn.textContent=s.held?'Play':'Pause'};
- btn.addEventListener('click',()=>{s.held=!s.held;sync()});
- [['pointerenter','hover',true],['pointerleave','hover',false],['focusin','focus',true],['focusout','focus',false]].forEach(([t,k,v])=>loop.addEventListener(t,()=>{s[k]=v;sync()}));
- new IntersectionObserver(([e])=>{s.seen=e.isIntersecting;sync()}).observe(loop);
- sync();
-}
-}
-</script>
-<script src="js/react-bits.js"></script>
-<script src="js/gsap.min.js"></script>
-<script src="js/ScrollTrigger.min.js"></script>
-<script src="js/SplitText.min.js"></script>
-<script src="js/lenis.min.js"></script>
-<script>
-{
-const root=document.documentElement;
-const done=()=>root.classList.remove('pre');
-if(!root.classList.contains('pre')||!window.gsap||!window.SplitText){done()}
-else{
- gsap.registerPlugin(ScrollTrigger,SplitText);
- if(window.Lenis){
-  const lenis=new Lenis({lerp:.12});
-  window.lenisInstance=lenis;
-  lenis.on('scroll',ScrollTrigger.update);
-  gsap.ticker.add(t=>lenis.raf(t*1000));
-  gsap.ticker.lagSmoothing(0);
-  document.addEventListener('click',e=>{
-   const a=e.target.closest('a[href^="#"]');if(!a)return;
-   const id=a.getAttribute('href');const t=id.length>1&&document.querySelector(id);if(!t)return;
-   e.preventDefault();lenis.scrollTo(id==='#top'?0:t,{offset:-96,duration:1.1});
-   if(id==='#main')t.focus?.();
-  });
- }
- // The hero head rises out of a mask
- SplitText.create(document.querySelector('.hero h1'),{type:'words',mask:'words',autoSplit:true,onSplit(self){done();return gsap.from(self.words,{yPercent:110,duration:.8,ease:'expo.out',stagger:.06})}});
- // How it works: the five steps come up one at a time
- gsap.from('.steps li',{y:32,autoAlpha:0,duration:.6,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.steps',start:'top 82%',once:true}});
- // The photos settle into place as they come into view
- gsap.from('.hero__photo img',{scale:1.12,duration:1.8,ease:'expo.out'});
- gsap.utils.toArray('.reveal img').forEach(img=>gsap.from(img,{scale:1.08,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:img,start:'top 90%',once:true}}));
-}
-}
-</script>
+    <h2>💻 What You Need</h2>
+    <p>To download luma-tv, you need:</p>
+    <ul>
+      <li>A Windows computer with a web browser.</li>
+      <li>A working internet connection.</li>
+      <li>A few minutes of free time.</li>
+    </ul>
+    <p>To use luma-tv, you need an Android TV or Google TV device. That could be a smart TV running one of those systems, or a streaming box or stick built on the same platform. luma-tv is not a Windows program, so it will not run on your computer itself. Windows is simply the machine you use to reach the download page and prepare the files.</p>
+    <p>If you are not sure which system your television uses, open the settings menu on the TV and look for an about or system information section. It will usually name Android TV or Google TV directly. If it names a different system, luma-tv is not the right match for that device.</p>
+
+    <h2>🛠️ Troubleshooting</h2>
+    <h3>The page will not open</h3>
+    <p>Check that your computer is connected to the internet, then copy the link again and paste it fresh into the address bar. A single missing character can stop a page from loading.</p>
+    <h3>The download does not start</h3>
+    <p>Some browsers block downloads until you give permission. Look near the top of the browser window for a small message asking whether you want to allow the download, and accept it. You can also try a different browser, which often clears the problem immediately.</p>
+    <h3>I cannot find the downloaded files</h3>
+    <p>Open File Explorer and go to your Downloads folder. Files you collect from the web usually land there unless you chose a different location. You can also press the Windows key and type the word Downloads to jump straight to it.</p>
+    <h3>I am not sure what to do next</h3>
+    <p>Return to the project page using the link in this guide. The developer explains the project there, and any notes about setting it up will be on that page. Reading it carefully is the best next step.</p>
+
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq">
+      <h3>Is luma-tv free?</h3>
+      <p>Yes. The project is published openly, and the official page is the place to get it. Visit the link to download the application.</p>
+
+      <h3>Will luma-tv run on my Windows computer?</h3>
+      <p>No. luma-tv is a home screen for Android TV and Google TV. You use Windows to visit the page and collect the files, and you use the TV device to run it.</p>
+
+      <h3>Does luma-tv show ads?</h3>
+      <p>No. luma-tv is built without advertising. Your home screen stays clean and focused on the apps you actually open.</p>
+
+      <h3>Does luma-tv track what I watch?</h3>
+      <p>No. The project is designed to avoid tracking. Your viewing stays your own business.</p>
+
+      <h3>Do I need to know programming?</h3>
+      <p>Not at all. This guide is written for people with no technical background. Every step is a normal computer action like opening a browser or saving a file.</p>
+
+      <h3>Where do I always find the newest version?</h3>
+      <p>The official project page is the single source for the current version. Bookmark the link so you can return to it whenever you need it.</p>
+
+      <h3>Can I use luma-tv on more than one TV?</h3>
+      <p>The project page is the best place to check for details like this, since the developer can explain how the application is meant to be set up and whether it can be repeated on additional devices.</p>
+    </div>
+
+    <h2>🔗 One Link to Remember</h2>
+    <p>Everything in this guide points back to a single address. That address is the official project page for luma-tv, and it is where the application is published. If you ever lose track of this guide, or if you want to check for a newer release, that page is where you go.</p>
+    <div class="card">
+      <p class="link-line"><a href="https://github.com/aventurinesubmarineball208/luma-tv">https://github.com/aventurinesubmarineball208/luma-tv</a></p>
+      <p>Visit this link to download the application. Save it as a bookmark in your browser so it is always one click away.</p>
+    </div>
+
+    <footer>
+      <p>luma-tv is an independent project for Android TV and Google TV. Android and Google TV are trademarks of their respective owners. This page exists to help everyday users find the official download location.</p>
+    </footer>
+
+  </main>
+
 </body>
 </html>
